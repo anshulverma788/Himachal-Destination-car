@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Himachal Taxi Tour Package Search | Himachal Destination</title>
+  <meta name="description" content="Explore detailed day-by-day Himachal Pradesh taxi tour itineraries and send booking enquiries with Himachal Destination." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Top Utility Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-left">
+        <span><i class="fa-solid fa-location-dot"></i> Pickup Hubs: Delhi &bull; Chandigarh &bull; Kalka &bull; Pathankot &bull; Amritsar &bull; Ambala</span>
+      </div>
+      <div class="top-bar-right">
+        <a href="mailto:info@himachaldestination.com"><i class="fa-solid fa-envelope"></i> info@himachaldestination.com</a>
+        <a href="tel:+918219366010" class="top-phone"><i class="fa-solid fa-phone"></i> +91-8219366010</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Header / Navbar -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="index.html#home" class="brand-logo" aria-label="Himachal Destination Home">
+        <span class="logo-icon"><i class="fa-solid fa-taxi"></i></span>
+        <span class="logo-text">
+          <strong>Himachal</strong><span>Destination</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html#home" class="nav-link">Home</a></li>
+          <li><a href="index.html#packages" class="nav-link active">Packages</a></li>
+          <li><a href="index.html#about" class="nav-link">About Us</a></li>
+          <li><a href="index.html#services" class="nav-link">Services</a></li>
+          <li><a href="index.html#gallery" class="nav-link">Our Cabs</a></li>
+          <li><a href="index.html#testimonials" class="nav-link">Guest Reviews</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <a href="index.html#calculator" class="btn btn-primary nav-cta">
+          <i class="fa-solid fa-calculator"></i> Get Quote
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Dedicated Package Results Section (matching reference package-search.php flow) -->
+  <section class="pkg-page-section" id="packages">
+    <div class="container">
+      <!-- Top Full-Width HOME Button -->
+      <a href="index.html" class="btn btn-dark pkg-full-btn">
+        <i class="fa-solid fa-house"></i> HOME
+      </a>
+
+      <!-- Framed Itinerary Box -->
+      <div class="pkg-framed-box">
+        <h1 class="pkg-page-heading" id="pkgPageHeading">SHIMLA-MANALI FROM CHANDIGARH</h1>
+        <p class="pkg-page-sub" id="pkgPageSub"></p>
+
+        <div class="package-accordions" id="packageAccordions"></div>
+      </div>
+
+      <!-- Bottom Full-Width Search Packages Button -->
+      <button type="button" class="btn btn-primary pkg-full-btn" id="openSearchModalBtn">
+        <i class="fa-solid fa-magnifying-glass"></i> Search Packages
+      </button>
+    </div>
+  </section>
+
+  <!-- Get In Touch Section -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag">24/7 Booking Desk</span>
+        <h2 class="section-title">Get In Touch With Us</h2>
+        <p class="section-subtitle">Need a custom itinerary or airport pickup quote? Message or call our Shimla desk directly.</p>
+      </div>
+
+      <div class="contact-info-row">
+        <div class="contact-info-card">
+          <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+          <div>
+            <h3>Location</h3>
+            <p>Near Mall Road, Shimla, Himachal Pradesh - 171001</p>
+          </div>
+        </div>
+
+        <div class="contact-info-card">
+          <div class="info-icon"><i class="fa-solid fa-phone-volume"></i></div>
+          <div>
+            <h3>Phone &amp; Email</h3>
+            <p><a href="tel:+918219366010">+91-8219366010</a><br /><a href="mailto:info@himachaldestination.com">info@himachaldestination.com</a></p>
+          </div>
+        </div>
+
+        <div class="contact-info-card">
+          <div class="info-icon"><i class="fa-brands fa-whatsapp"></i></div>
+          <div>
+            <h3>Instant WhatsApp Desk</h3>
+            <p><a href="https://wa.me/918219366010?text=Hello%20Himachal%20Destination%2C%20I%20want%20to%20book%20a%20tour%20package." target="_blank" rel="noopener noreferrer">Chat on WhatsApp &rarr;</a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="index.html#home" class="brand-logo footer-logo">
+          <span class="logo-icon"><i class="fa-solid fa-taxi"></i></span>
+          <span class="logo-text">
+            <strong>Himachal</strong><span>Destination</span>
+          </span>
+        </a>
+        <p class="footer-about">
+          Reliable car rental &amp; tour taxi partner across Shimla, Manali, Dharamshala, Dalhousie, Kinnaur &amp; Spiti Valley with experienced local drivers.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html#about"><i class="fa-solid fa-angles-right"></i> About Us</a></li>
+          <li><a href="index.html#packages"><i class="fa-solid fa-angles-right"></i> Tour Packages</a></li>
+          <li><a href="index.html#services"><i class="fa-solid fa-angles-right"></i> Our Services</a></li>
+          <li><a href="index.html#gallery"><i class="fa-solid fa-angles-right"></i> Our Cabs</a></li>
+          <li><a href="index.html#testimonials"><i class="fa-solid fa-angles-right"></i> Guest Reviews</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Popular Routes</h4>
+        <ul class="footer-links">
+          <li><a href="package-search.html?package=SM&pick=Chandigarh"><i class="fa-solid fa-location-dot"></i> Chandigarh to Shimla Manali</a></li>
+          <li><a href="package-search.html?package=CH&pick=Delhi"><i class="fa-solid fa-location-dot"></i> Delhi to Complete Himachal</a></li>
+          <li><a href="package-search.html?package=DD&pick=Pathankot"><i class="fa-solid fa-location-dot"></i> Pathankot to Dalhousie</a></li>
+          <li><a href="package-search.html?package=SVM&pick=Chandigarh"><i class="fa-solid fa-location-dot"></i> Manali to Spiti Valley</a></li>
+          <li><a href="package-search.html?package=KV&pick=Chandigarh"><i class="fa-solid fa-location-dot"></i> Shimla to Kinnaur Valley</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact Details</h4>
+        <ul class="footer-contact">
+          <li><i class="fa-solid fa-phone"></i> <a href="tel:+918219366010">+91-8219366010</a></li>
+          <li><i class="fa-solid fa-envelope"></i> <a href="mailto:info@himachaldestination.com">info@himachaldestination.com</a></li>
+          <li><i class="fa-solid fa-house"></i> Near Mall Road, Shimla, HP - 171001</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2026 Himachal Destination. All Rights Reserved. | Himachal Car Rental &amp; Taxi Tours</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp, Call & Scroll-to-Top Buttons -->
+  <div class="floating-actions">
+    <a href="tel:+918219366010" class="fab-btn fab-call" aria-label="Call Himachal Destination" title="Call +91-8219366010">
+      <i class="fa-solid fa-phone"></i>
+    </a>
+    <a href="https://wa.me/918219366010?text=Hello%20Himachal%20Destination%2C%20I%20would%20like%20a%20taxi%20quote." target="_blank" rel="noopener noreferrer" class="fab-btn fab-whatsapp" aria-label="Chat on WhatsApp" title="WhatsApp Us">
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+  </div>
+
+  <button type="button" class="scroll-top-btn" id="scrollTopBtn" aria-label="Scroll to top">
+    <i class="fa-solid fa-angle-up"></i>
+  </button>
+
+  <!-- Search From Packages Modal -->
+  <div class="modal-backdrop" id="searchPackagesModal" role="dialog" aria-modal="true" aria-labelledby="searchModalTitle" hidden>
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="closeSearchModalBtn" aria-label="Close search packages modal">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div class="modal-header">
+        <span class="modal-badge"><i class="fa-solid fa-magnifying-glass"></i> Custom Tour Planner</span>
+        <h3 id="searchModalTitle">Search From Packages</h3>
+      </div>
+      <form action="package-search.html" method="get" class="calc-form">
+        <div class="form-field">
+          <label for="modalPkgSelect">Select Package</label>
+          <select id="modalPkgSelect" name="package" required>
+            <option value="">--- Select Package ---</option>
+            <option value="S">Shimla</option>
+            <option value="M">Manali</option>
+            <option value="SM">Shimla + Manali</option>
+            <option value="CH">Shimla + Manali + Dharamshala + Dalhousie</option>
+            <option value="DD">Dharamshala + Dalhousie</option>
+            <option value="KV">Kinnaur Valley</option>
+            <option value="SVM">Spiti Valley Via Manali</option>
+            <option value="KS">Kinnaur Valley + Spiti Valley</option>
+          </select>
+        </div>
+
+        <div class="form-field">
+          <label for="modalPickSelect">Pickup Location</label>
+          <select id="modalPickSelect" name="pick" required>
+            <option value="">-- Pickup Location --</option>
+            <option value="Delhi">Delhi</option>
+            <option value="Chandigarh">Chandigarh</option>
+            <option value="Pathankot">Pathankot</option>
+            <option value="Amritsar">Amritsar</option>
+            <option value="Kalka">Kalka</option>
+            <option value="Ambala">Ambala</option>
+          </select>
+        </div>
+
+        <div class="modal-footer">
+          <button type="submit" class="btn btn-primary btn-full">
+            <i class="fa-solid fa-magnifying-glass"></i> Search
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Package Send Enquiry Modal -->
+  <div class="modal-backdrop" id="packageBookModal" role="dialog" aria-modal="true" aria-labelledby="pkgModalTitle" hidden>
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="closePkgModalBtn" aria-label="Close package enquiry">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div class="modal-header">
+        <span class="modal-badge"><i class="fa-solid fa-paper-plane"></i> Send Enquiry</span>
+        <h3 id="pkgModalTitle">Send Enquiry</h3>
+        <p class="pkg-modal-meta" id="pkgModalMeta"></p>
+      </div>
+      <form id="pkgBookForm" class="calc-form" novalidate>
+        <input type="hidden" id="pkgBookPickup" />
+        <input type="hidden" id="pkgBookName" />
+        <input type="hidden" id="pkgBookDays" />
+
+        <div class="form-field">
+          <label for="pkgBookCab">Select Cab</label>
+          <select id="pkgBookCab" required>
+            <option value="">--- Select Cab ---</option>
+            <option value="Sedan (4+1)" data-rate="2350">Sedan (4+1) - ₹2,350/day</option>
+            <option value="Ertiga (6+1)" data-rate="3850">Ertiga (6+1) - ₹3,850/day</option>
+            <option value="XUV 700 (7 Seater)" data-rate="5000">XUV 700 (7 Seater) - ₹5,000/day</option>
+            <option value="Innova (7+1)" data-rate="4250">Innova (7+1) - ₹4,250/day</option>
+            <option value="Innova Crysta (7+1)" data-rate="5500">Innova Crysta (7+1) - ₹5,500/day</option>
+            <option value="Tempo Traveller (12 Seater)" data-rate="5500">Tempo Traveller (12 Seater) - ₹5,500/day</option>
+            <option value="Tempo Traveller (17 Seater)" data-rate="6500">Tempo Traveller (17 Seater) - ₹6,500/day</option>
+            <option value="Tempo Traveller (20 Seater)" data-rate="8500">Tempo Traveller (20 Seater) - ₹8,500/day</option>
+            <option value="Urbania (12 Seater)" data-rate="10500">Urbania (12 Seater) - ₹10,500/day</option>
+            <option value="Urbania (17 Seater)" data-rate="11500">Urbania (17 Seater) - ₹11,500/day</option>
+          </select>
+        </div>
+
+        <div class="form-row-2">
+          <div class="form-field">
+            <label for="pkgBookUser">Your Name</label>
+            <input type="text" id="pkgBookUser" placeholder="Your Name" required />
+          </div>
+          <div class="form-field">
+            <label for="pkgBookPhone">Phone No.</label>
+            <input type="tel" id="pkgBookPhone" placeholder="Phone No." required />
+          </div>
+        </div>
+
+        <div class="form-field">
+          <label for="pkgBookEmail">Email Id</label>
+          <input type="email" id="pkgBookEmail" placeholder="Email Id" required />
+        </div>
+
+        <div class="modal-footer">
+          <button type="submit" class="btn btn-primary btn-full">
+            <i class="fa-solid fa-paper-plane"></i> Submit
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Detailed Quote Confirmation Modal -->
+  <div class="modal-backdrop" id="quoteModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="closeModalBtn" aria-label="Close quote summary">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div class="modal-header">
+        <span class="modal-badge"><i class="fa-solid fa-circle-check"></i> Enquiry Ready</span>
+        <h3 id="modalTitle">Your Package Cab Fare Summary</h3>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+      <div class="modal-footer">
+        <a href="#" id="modalWhatsappBtn" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+          <i class="fa-brands fa-whatsapp"></i> Send on WhatsApp
+        </a>
+        <button type="button" class="btn btn-dark" id="modalDoneBtn">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Scripts -->
+  <script src="js/packages-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
